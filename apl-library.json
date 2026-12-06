@@ -1,0 +1,20 @@
+{
+  "name": "py_horned_owl",
+  "package": "py-horned-owl",
+  "version": "1.0.0",
+  "title": "مكتبة py_horned_owl — مكتبة pyhornedowl للغة APL للغة APL",
+  "description": "مكتبة pyhornedowl للغة APL. كلمات عربية للغة APL تلف حزمة pyhornedowl.",
+  "entry": "py_horned_owl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-horned-owl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_horned_owl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_horned_owl"
+}
